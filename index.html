@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="locked">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Baraat — Dr. Sana Ijaz &amp; Zeeshan Javed Guraya</title>
+    <meta name="description" content="Interactive wedding invitation — Baraat of Dr. Sana Ijaz & Zeeshan Javed Guraya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Pinyon Script add kiya gaya hai BARAAT ke liye (capitals mein bhi elegant) -->
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+    <!-- ============ LOADER ============ -->
+    <div id="loader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <p>Preparing your invitation</p>
+    </div>
+
+    <!-- ============ VIEW 1 : THE BOOK ============ -->
+    <section id="bookView" aria-label="Wedding invitation book">
+        <div class="petals-layer" id="bookPetals"></div>
+        <div class="rose rose-tl"></div><div class="rose rose-tr"></div>
+        <div class="rose rose-bl"></div><div class="rose rose-br"></div>
+
+        <div class="book-scene">
+            <div class="book" id="book" role="button" tabindex="0" aria-label="Tap the book to open the invitation">
+                <div class="book-inner">
+                    <div class="pages"><i></i><i></i><i></i></div>
+                    <div class="cover">
+                        <div class="face front">
+                            <span class="corner c1"></span><span class="corner c2"></span>
+                            <span class="corner c3"></span><span class="corner c4"></span>
+                            <svg class="emblem" viewBox="0 0 100 100" aria-hidden="true">
+                                <g fill="none" stroke="#D4AF65" stroke-width="2.4">
+                                    <rect x="26" y="26" width="48" height="48" rx="4" />
+                                    <rect x="26" y="26" width="48" height="48" rx="4" transform="rotate(45 50 50)" />
+                                    <circle cx="50" cy="50" r="9" />
+                                    <circle cx="50" cy="50" r="4" fill="#D4AF65" stroke="none" />
+                                </g>
+                            </svg>
+                            <h1 class="cover-title">Baraat</h1>
+                            <p class="cover-sub">A Wedding Invitation</p>
+                        </div>
+                        <div class="face back"></div>
+                    </div>
+                </div>
+                <div class="book-shadow"></div>
+            </div>
+            <div class="tap-hint">
+                <p>TAP THE BOOK TO OPEN</p>
+                <svg class="finger" viewBox="0 0 40 60" aria-hidden="true">
+                    <path d="M20 4c-4 0-6 3-6 7v22l-4-3c-3-2-6 1-4 4l7 11c1.5 3 4 5 7 5h6c5 0 8-4 8-9V24c0-4-3-4-5-4s-4 1-4 4v-9c0-4-2-7-5-7z" fill="#fff" stroke="#8B1E35" stroke-width="1.6" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ VIEW 2 : THE INVITATION ============ -->
+    <main id="inviteView" aria-hidden="true">
+        <div class="petals-layer" id="invitePetals"></div>
+
+        <!-- 1 · INTRO -->
+        <section class="screen intro" id="section-intro">
+            <div class="arch-frame">
+                <span class="finial" aria-hidden="true"></span>
+                <svg class="sprig" viewBox="0 0 60 70" aria-hidden="true">
+                    <g stroke="#2e7d32" stroke-width="2" fill="none"><path d="M30 68V30" /><path d="M30 40c-8-4-12-2-14 2" /><path d="M30 34c8-4 12-2 14 2" /></g>
+                    <circle cx="30" cy="24" r="6" fill="#E8506E" />
+                    <circle cx="20" cy="30" r="5" fill="#F06E8E" />
+                    <circle cx="40" cy="30" r="5" fill="#F06E8E" />
+                </svg>
+                <p class="bismillah reveal">In the Name of Allah,<br>the Most Beneficent and the Most Merciful</p>
+                <p class="host reveal">Mrs. Haji Mohammad Ijaz<br><span>requests the honour of your presence at the wedding ceremony of her beloved daughter</span></p>
+                <h2 class="name bride" id="brideName" data-text="Dr. Sana Ijaz"></h2>
+                <p class="with reveal">With</p>
+                <h2 class="name groom" id="groomName" data-text="Zeeshan Javed Guraya"></h2>
+                <p class="invite-line reveal">We cordially invite you and your family to join us and bless the couple on their special day.</p>
+            </div>
+            <div class="scroll-cue" aria-hidden="true"><span>SCROLL</span><i></i></div>
+        </section>
+
+        <!-- 2 · SAVE THE DATE -->
+        <section class="screen save" id="section-save">
+            <div class="save-frame reveal">
+                <svg class="sf-svg c1" viewBox="0 0 60 60" aria-hidden="true"><path d="M5 55 Q 5 5 55 5" fill="none" stroke="#D4AF65" stroke-width="2" /><circle cx="5" cy="55" r="3" fill="#D4AF65" /><circle cx="55" cy="5" r="3" fill="#D4AF65" /></svg>
+                <svg class="sf-svg c2" viewBox="0 0 60 60" aria-hidden="true"><path d="M55 55 Q 55 5 5 5" fill="none" stroke="#D4AF65" stroke-width="2" /><circle cx="55" cy="55" r="3" fill="#D4AF65" /><circle cx="5" cy="5" r="3" fill="#D4AF65" /></svg>
+                <svg class="sf-svg c3" viewBox="0 0 60 60" aria-hidden="true"><path d="M5 5 Q 5 55 55 55" fill="none" stroke="#D4AF65" stroke-width="2" /><circle cx="5" cy="5" r="3" fill="#D4AF65" /><circle cx="55" cy="55" r="3" fill="#D4AF65" /></svg>
+                <svg class="sf-svg c4" viewBox="0 0 60 60" aria-hidden="true"><path d="M55 5 Q 55 55 5 55" fill="none" stroke="#D4AF65" stroke-width="2" /><circle cx="55" cy="5" r="3" fill="#D4AF65" /><circle cx="5" cy="55" r="3" fill="#D4AF65" /></svg>
+
+                <p class="save-title">Save the Date</p>
+                <p class="save-sub">Pull to Reveal</p>
+
+                <div class="pull-wrap" id="saveDateSection">
+                    <div class="rod" id="rodWrap"><i></i><i></i></div>
+                    <div class="burst-zone" id="burstZone"></div>
+                    <div class="scroll-paper" id="scrollPaper">
+                        <div class="paper-inner">
+                            <svg class="mini-emblem" viewBox="0 0 100 100" aria-hidden="true">
+                                <g fill="none" stroke="#D4AF65" stroke-width="3"><rect x="26" y="26" width="48" height="48" rx="4" /><rect x="26" y="26" width="48" height="48" rx="4" transform="rotate(45 50 50)" /></g>
+                            </svg>
+                            <p class="d-day">WEDNESDAY</p>
+                            <p class="d-date">20</p>
+                            <p class="d-month">January 2027</p>
+                            <span class="d-flourish" aria-hidden="true"></span>
+                        </div>
+                    </div>
+                    <button class="tassel" id="tassel" aria-label="Drag the tassel down to reveal the date">
+                        <i class="t-cord"></i><i class="t-knot"></i><i class="t-cap"></i><i class="t-gem"></i><i class="t-fringe"></i>
+                        <svg class="finger finger-small" viewBox="0 0 40 60" aria-hidden="true">
+                            <path d="M20 4c-4 0-6 3-6 7v22l-4-3c-3-2-6 1-4 4l7 11c1.5 3 4 5 7 5h6c5 0 8-4 8-9V24c0-4-3-4-5-4s-4 1-4 4v-9c0-4-2-7-5-7z" fill="#fff" stroke="#8B1E35" stroke-width="1.6" />
+                        </svg>
+                    </button>
+                    <p class="pull-note" id="pullNote">Drag the tassel down</p>
+                </div>
+
+                <div class="countdown" id="countdown" hidden>
+                    <div><b id="cdD">–</b><span>Days</span></div><i>·</i>
+                    <div><b id="cdH">–</b><span>Hrs</span></div><i>·</i>
+                    <div><b id="cdM">–</b><span>Min</span></div><i>·</i>
+                    <div><b id="cdS">–</b><span>Sec</span></div>
+                </div>
+                <p class="cd-done" id="cdDone" hidden>The Baraat has arrived — Alhamdulillah!</p>
+                <button class="btn gold" id="calBtn" hidden>📅 ADD TO CALENDAR</button>
+            </div>
+        </section>
+
+        <!-- 3 · BARAAT EVENT -->
+        <section class="screen event">
+            <p class="event-eyebrow reveal">The Main Event</p>
+            <div class="event-card reveal">
+                <div class="ec-arch">
+                    <svg class="ec-arch-svg" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0,180 L0,90 Q0,0 200,0 Q400,0 400,90 L400,180 Z" fill="#6E1F2F" />
+                        <path d="M0,180 L0,90 Q0,0 200,0 Q400,0 400,90 L400,180 Z" fill="none" stroke="#D4AF65" stroke-width="1.5" />
+                    </svg>
+                    <svg class="ec-hang" viewBox="0 0 40 80" aria-hidden="true">
+                        <line x1="20" y1="0" x2="20" y2="40" stroke="#D4AF65" stroke-width="1" />
+                        <circle cx="20" cy="44" r="5" fill="#D4AF65" />
+                        <circle cx="20" cy="44" r="2" fill="#8B1E35" />
+                        <path d="M20 52 L14 68 L20 64 L26 68 Z" fill="#D4AF65" />
+                        <circle cx="20" cy="72" r="2" fill="#D4AF65" />
+                    </svg>
+                    <h3 class="ec-title">Baraat</h3>
+                </div>
+
+                <div class="ec-inner">
+                    <div class="ec-divider-main">
+                        <span></span><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 0 L14 7 L7 14 L0 7 Z" fill="#D4AF65" /></svg><span></span>
+                    </div>
+
+                    <div class="ec-schedule">
+                        <div class="ec-row">
+                            <span class="ec-label">Arrival of Baraat</span>
+                            <span class="ec-time">12:00 PM</span>
+                        </div>
+                        <div class="ec-divider"></div>
+                        <div class="ec-row">
+                            <span class="ec-label">Nikkah Ceremony</span>
+                            <span class="ec-time">12:30 PM</span>
+                        </div>
+                        <div class="ec-divider"></div>
+                        <div class="ec-row">
+                            <span class="ec-label">Lunch</span>
+                            <span class="ec-time">01:00 PM</span>
+                        </div>
+                    </div>
+
+                    <svg class="ec-flourish-bot" viewBox="0 0 200 30" aria-hidden="true">
+                        <path d="M10 15 Q50 25 100 15 Q150 5 190 15" fill="none" stroke="#D4AF65" stroke-width="1.2" />
+                        <circle cx="100" cy="15" r="3" fill="#D4AF65" />
+                        <circle cx="60" cy="18" r="1.5" fill="#D4AF65" />
+                        <circle cx="140" cy="12" r="1.5" fill="#D4AF65" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4 · LOCATION (line hata di, sirf icon) -->
+        <section class="screen location">
+            <p class="eyebrow reveal">LOCATION</p>
+            <h3 class="h-title reveal">How to Reach</h3>
+            <div class="map-card reveal">
+                <div class="map-border"></div>
+                <svg viewBox="0 0 320 200" class="map-svg" aria-hidden="true">
+                    <rect width="320" height="200" rx="14" fill="#FCE9EA" />
+                    <path d="M0 60h320M0 140h320M90 0v200M230 0v200" stroke="#f3d6da" stroke-width="10" />
+                    <rect x="112" y="66" width="96" height="62" rx="8" fill="#fff" stroke="#D4AF65" stroke-width="1.5" />
+                    <text x="160" y="92" text-anchor="middle" font-size="13" font-weight="600" fill="#6E1F2F" font-family="Montserrat">Mughal Azam</text>
+                    <text x="160" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#6E1F2F" font-family="Montserrat">Marquee</text>
+                    <path id="routePath" d="M20 180C80 150 120 160 150 130s60-40 90-52" fill="none" stroke="#6E1F2F" stroke-width="3.5" stroke-dasharray="6 7" />
+                    <g class="pin"><path d="M240 62c-10 0-17 8-17 17 0 12 17 26 17 26s17-14 17-26c0-9-7-17-17-17z" fill="#8B1E35" /><circle cx="240" cy="79" r="6" fill="#fff" /></g>
+                    <text x="20" y="172" font-size="11" font-weight="600" fill="#8B1E35" font-family="Montserrat">Near THQ Hospital,</text>
+                    <text x="20" y="188" font-size="11" font-weight="600" fill="#8B1E35" font-family="Montserrat">Mian Channu</text>
+                </svg>
+                <h4 class="map-venue">Mughal Azam Marquee</h4>
+                <!-- map-address line hata di gayi -->
+                <div class="loc-btns">
+                    <a class="btn wine" id="dirBtn" href="https://www.google.com/maps/search/?api=1&query=Mughal+Azam+Marquee+Near+THQ+Hospital+Mian+Channu" target="_blank" rel="noopener">➤ GET DIRECTIONS</a>
+                    <button class="btn outline" id="copyBtn">COPY ADDRESS</button>
+                </div>
+                <p class="copy-ok" id="copyOk" hidden>Address copied ✓</p>
+            </div>
+        </section>
+
+        <!-- 5 · CLOSING -->
+        <section class="screen closing">
+            <div class="closing-frame reveal">
+                <svg class="closing-border-svg c1" viewBox="0 0 80 80" aria-hidden="true">
+                    <path d="M5 75 Q5 5 75 5" fill="none" stroke="#D4AF65" stroke-width="2" />
+                    <circle cx="5" cy="75" r="4" fill="#D4AF65" />
+                    <circle cx="75" cy="5" r="4" fill="#D4AF65" />
+                    <circle cx="40" cy="40" r="2" fill="#D4AF65" />
+                </svg>
+                <svg class="closing-border-svg c2" viewBox="0 0 80 80" aria-hidden="true">
+                    <path d="M75 75 Q75 5 5 5" fill="none" stroke="#D4AF65" stroke-width="2" />
+                    <circle cx="75" cy="75" r="4" fill="#D4AF65" />
+                    <circle cx="5" cy="5" r="4" fill="#D4AF65" />
+                    <circle cx="40" cy="40" r="2" fill="#D4AF65" />
+                </svg>
+                <svg class="closing-border-svg c3" viewBox="0 0 80 80" aria-hidden="true">
+                    <path d="M5 5 Q5 75 75 75" fill="none" stroke="#D4AF65" stroke-width="2" />
+                    <circle cx="5" cy="5" r="4" fill="#D4AF65" />
+                    <circle cx="75" cy="75" r="4" fill="#D4AF65" />
+                    <circle cx="40" cy="40" r="2" fill="#D4AF65" />
+                </svg>
+                <svg class="closing-border-svg c4" viewBox="0 0 80 80" aria-hidden="true">
+                    <path d="M75 5 Q75 75 5 75" fill="none" stroke="#D4AF65" stroke-width="2" />
+                    <circle cx="75" cy="5" r="4" fill="#D4AF65" />
+                    <circle cx="5" cy="75" r="4" fill="#D4AF65" />
+                    <circle cx="40" cy="40" r="2" fill="#D4AF65" />
+                </svg>
+
+                <svg class="sprig" viewBox="0 0 60 70" aria-hidden="true">
+                    <g stroke="#2e7d32" stroke-width="2" fill="none"><path d="M30 68V30" /></g>
+                    <circle cx="30" cy="24" r="6" fill="#E8506E" />
+                    <circle cx="21" cy="31" r="5" fill="#F06E8E" />
+                    <circle cx="39" cy="31" r="5" fill="#F06E8E" />
+                </svg>
+
+                <p class="closing-eyebrow reveal">With the Blessings of Allah</p>
+                <h3 class="closing-title reveal">We can't wait to celebrate with you!</h3>
+                <p class="closing-line reveal">Your presence will make our celebration even more special.</p>
+
+                <div class="closing-names reveal">
+                    <span class="script">Dr. Sana Ijaz</span>
+                    <em>&amp;</em>
+                    <span class="script">Zeeshan Javed Guraya</span>
+                </div>
+
+                <p class="with-love reveal">With love,<br>The Family</p>
+                <p class="rsvp-line reveal">RSVP: All Family Members · 0300-8395585</p>
+            </div>
+        </section>
+    </main>
+
+    <button id="musicBtn" aria-label="Play or pause music" hidden>
+        <svg viewBox="0 0 24 24" class="ic-play"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
+        <svg viewBox="0 0 24 24" class="ic-pause"><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor" /></svg>
+    </button>
+
+    <audio id="song" src="assets/song.mp3" loop preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
